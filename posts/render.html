@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>render</title>
+<link rel="stylesheet" href="../css/table.css?v=50">
+<style>
+  html, body { margin: 0; background: #fff; }
+  body { background-image: none; }
+  .frame { width: 1080px; }
+  .frame .art { width: 1080px; }
+  .pdf .frame { page-break-after: always; break-after: page; }
+  @page { size: 1080px 1350px; margin: 0; }
+</style></head>
+<body>
+<script>
+// Builds post artwork straight from the board's own templates, so the files and the board never drift apart.
+(async () => {
+  const q = new URLSearchParams(location.search);
+  const html = await (await fetch('../index.html')).text();
+  const doc = new DOMParser().parseFromString(html, 'text/html');
+  const posts = doc.querySelector('#t-posts').content;
+  const pick = q.get('art');
+  const nodes = pick === 'all-slides' ? [...posts.querySelectorAll('.art.slide')]
+    : pick === 'email' ? [posts.querySelector('.art-ne')]
+    : [posts.querySelector('.art.slide.m' + pick)];
+  if (pick === 'all-slides') document.body.classList.add('pdf');
+  nodes.forEach((n) => { const f = document.createElement('div'); f.className = 'frame'; f.append(document.importNode(n, true)); document.body.append(f); });
+  await document.fonts.ready;
+  document.body.dataset.ready = '1';
+})();
+</script>
+</body></html>

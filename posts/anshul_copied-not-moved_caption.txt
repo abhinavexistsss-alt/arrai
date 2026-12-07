@@ -1,0 +1,11 @@
+This year, working through an agency partner, we switched a lawn care company to a new CRM pipeline over one weekend: 2,727 live deals, with the sales team back at their desks on Monday.
+
+The company had grown into a pipeline built for a smaller version of itself. Stages didn't match how a job moves from quote to recurring service, so reports couldn't answer basic questions and automations fired at the wrong moments.
+
+We mapped every old stage to a new one and rehearsed the move on a copy on 17 September. The ordering bug turned up in rehearsal, not on the day.
+
+On the weekend we copied every deal onto the new structure instead of moving it, so the old pipeline stayed as the rollback. With the deals came 171 subscriptions, 285 quotes, 3,027 notes, 375 tasks and 300 line items, and 6,935 links to contacts, companies and quotes were re-made. A ledger paired every old record with its new one. Zero skipped, zero routing mismatches.
+
+Then all 25 reports were repointed and a 115-point checklist audit ran against the owner's own list. The rollback stayed until the owner signed off.
+
+If a CRM change is coming, I'd settle two things before anything moves: what the undo is, and who decides when it ends.

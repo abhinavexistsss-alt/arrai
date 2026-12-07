@@ -1,0 +1,11 @@
+A founder we worked with this year could meet one person at an event and end up with four separate pieces of them: a note in his notebook, a business card, a photo of a slide, a voice memo.
+
+Sorting them took hours after every event. Which connections mattered came down to luck.
+
+The worst case was anyone without an email address. His CRM couldn't hold a contact without one, so those people quietly went nowhere.
+
+What we built starts in Slack. He drops in whatever he has: a card or badge photo, a screenshot, a voice memo, a typed note. Name, title, company and next step are pulled out, the contact is enriched and written to the CRM, and a card comes back in Slack.
+
+No email? The contact is matched to the record that already exists and updated, or the bot asks him for the email in the thread.
+
+If you meet people in person, it's worth knowing what your own CRM does with someone who has no email address.
